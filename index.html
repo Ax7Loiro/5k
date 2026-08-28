@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>5.000 vezes Te Amo ❤️</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    font-family: Arial, sans-serif;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #050008,
+            #21001f,
+            #080021,
+            #25000d,
+            #050008
+        );
+
+    background-size: 400% 400%;
+
+    animation: fundo 12s ease infinite;
+
+    overflow-x: hidden;
+}
+
+@keyframes fundo {
+
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+
+}
+
+header {
+    text-align: center;
+
+    padding: 35px 20px 20px;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+    background:
+        rgba(5, 0, 10, 0.88);
+
+    backdrop-filter: blur(12px);
+
+    border-bottom:
+        1px solid
+        rgba(255,255,255,0.08);
+}
+
+h1 {
+    margin: 0;
+
+    font-size:
+        clamp(28px, 7vw, 55px);
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff4fa3,
+            #ffffff,
+            #c46cff,
+            #ff4fa3
+        );
+
+    background-size: 300%;
+
+    -webkit-background-clip: text;
+
+    background-clip: text;
+
+    color: transparent;
+
+    animation:
+        brilho 4s linear infinite;
+}
+
+@keyframes brilho {
+
+    from {
+        background-position: 0%;
+    }
+
+    to {
+        background-position: 300%;
+    }
+
+}
+
+.contador {
+    margin-top: 10px;
+
+    color: #ddd;
+
+    font-size: 17px;
+}
+
+button {
+    margin-top: 18px;
+
+    padding: 13px 22px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff248f,
+            #8b2cff
+        );
+
+    box-shadow:
+        0 0 20px
+        rgba(255,40,150,0.25);
+
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.06);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+#container {
+
+    width: min(1000px, 94%);
+
+    margin: 30px auto 80px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(250px, 1fr)
+        );
+
+    gap: 18px;
+
+}
+
+.card {
+
+    min-height: 130px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 20px;
+
+    border-radius: 22px;
+
+    background:
+        rgba(255,255,255,0.055);
+
+    border:
+        1px solid
+        rgba(255,255,255,0.09);
+
+    box-shadow:
+        0 8px 35px
+        rgba(0,0,0,0.25);
+
+    transition:
+        transform 0.3s,
+        box-shadow 0.3s;
+
+    animation:
+        entrada 0.5s ease both;
+
+}
+
+.card:hover {
+
+    transform:
+        translateY(-6px)
+        scale(1.02);
+
+    box-shadow:
+        0 12px 40px
+        rgba(255,60,170,0.2);
+
+}
+
+@keyframes entrada {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* ========================= */
+/* ESTILOS DAS DECLARAÇÕES */
+/* ========================= */
+
+.estilo1 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.estilo2 {
+    font-size: 21px;
+    letter-spacing: 3px;
+}
+
+.estilo3 {
+    font-size: 19px;
+    line-height: 2;
+}
+
+.estilo4 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-style: italic;
+}
+
+.estilo5 {
+    font-size: 30px;
+    text-shadow:
+        0 0 10px #ff4fa3,
+        0 0 25px #ff4fa3;
+}
+
+.estilo6 {
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.estilo7 {
+    font-size: 24px;
+    transform: rotate(-2deg);
+}
+
+.estilo8 {
+    font-size: 22px;
+    font-family: "Courier New", monospace;
+}
+
+.estilo9 {
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.estilo10 {
+    font-size: 28px;
+    font-weight: 900;
+}
+
+
+/* ========================= */
+/* RODAPÉ */
+/* ========================= */
+
+.final {
+
+    text-align: center;
+
+    padding: 60px 20px;
+
+}
+
+.final .coracao {
+
+    font-size: 80px;
+
+    display: inline-block;
+
+    animation:
+        pulsar 1.2s ease infinite;
+
+}
+
+@keyframes pulsar {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+
+}
+
+.final h2 {
+
+    font-size:
+        clamp(28px, 7vw, 50px);
+
+}
+
+.final p {
+
+    color: #ccc;
+
+    font-size: 18px;
+
+}
+
+
+/* ========================= */
+/* CELULAR */
+/* ========================= */
+
+@media(max-width: 600px) {
+
+    #container {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+    .card {
+
+        min-height: 110px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+    <h1>
+        ❤️ 5.000 vezes TE AMO ❤️
+    </h1>
+
+    <div class="contador" id="contador">
+        Preparando 5.000 declarações...
+    </div>
+
+    <button onclick="embaralhar()">
+        🔀 EMBARALHAR
+    </button>
+
+</header>
+
+
+<div id="container"></div>
+
+
+<div class="final">
+
+    <div class="coracao">
+        ❤️
+    </div>
+
+    <h2>
+        E ainda faltaram palavras...
+    </h2>
+
+    <p>
+        Porque 5.000 vezes ainda parece pouco.
+    </p>
+
+</div>
+
+
+<script>
+
+
+const container =
+    document.getElementById("container");
+
+
+const contador =
+    document.getElementById("contador");
+
+
+/* ========================================= */
+/* DESENHOS */
+/* ========================================= */
+
+const desenhos = [
+
+`❤️
+TE AMO
+❤️`,
+
+`♡♡♡♡♡
+  TE AMO
+♡♡♡♡♡`,
+
+`★ TE AMO ★`,
+
+`✨ TE AMO ✨`,
+
+`🌹 TE AMO 🌹`,
+
+`💖 TE AMO 💖`,
+
+`💕 TE AMO 💕`,
+
+`💗 TE AMO 💗`,
+
+`💘 TE AMO 💘`,
+
+`💝 TE AMO 💝`,
+
+`💞 TE AMO 💞`,
+
+`💓 TE AMO 💓`,
+
+`💟 TE AMO 💟`,
+
+`🌙 TE AMO 🌙`,
+
+`☀️ TE AMO ☀️`,
+
+`⭐ TE AMO ⭐`,
+
+`🌟 TE AMO 🌟`,
+
+`🫶 TE AMO 🫶`,
+
+`🥹 TE AMO 🥹`,
+
+`😍 TE AMO 😍`
+
+];
+
+
+/* ========================================= */
+/* MOLDURAS */
+/* ========================================= */
+
+const molduras = [
+
+`╔══════════════╗
+      TE AMO
+╚══════════════╝`,
+
+`╭──────────────╮
+      TE AMO
+╰──────────────╯`,
+
+`┌──────────────┐
+      TE AMO
+└──────────────┘`,
+
+`╰┈➤ TE AMO ❤️`,
+
+`♡━━━━━━━━♡
+   TE AMO
+♡━━━━━━━━♡`,
+
+`★━━━━━━━━★
+   TE AMO
+★━━━━━━━━★`,
+
+`♥━━━━━━━━♥
+   TE AMO
+♥━━━━━━━━♥`,
+
+`✦━━━━━━━━✦
+   TE AMO
+✦━━━━━━━━✦`,
+
+`༺♡༻ TE AMO ༺♡༻`,
+
+`『 TE AMO 』`,
+
+`【 TE AMO 】`,
+
+`《 TE AMO 》`,
+
+`〈 TE AMO 〉`,
+
+`〖 TE AMO 〗`
+
+];
+
+
+/* ========================================= */
+/* FRASES CURTAS */
+/* ========================================= */
+
+const frases = [
+
+"TE AMO ❤️",
+
+"TE AMO MUITO ❤️",
+
+"TE AMO DEMAIS ❤️",
+
+"EU TE AMO ❤️",
+
+"TE AMO PRA CARALHO ❤️",
+
+"TE AMO MAIS QUE ONTEM ❤️",
+
+"TE AMO MAIS A CADA DIA ❤️",
+
+"TE AMO, SIMPLES ASSIM ❤️",
+
+"TE AMO, MEU BEM ❤️",
+
+"TE AMO, LINDA ❤️",
+
+"TE AMO, SUA LINDA ❤️",
+
+"TE AMO INFINITAMENTE ❤️",
+
+"TE AMO SEMPRE ❤️",
+
+"TE AMO ATÉ O INFINITO ❤️",
+
+"TE AMO ALÉM DAS PALAVRAS ❤️",
+
+"TE AMO MAIS DO QUE CONSIGO EXPLICAR ❤️",
+
+"TE AMO COM TODO MEU CORAÇÃO ❤️",
+
+"TE AMO DE TODO MEU CORAÇÃO ❤️",
+
+"TE AMO HOJE ❤️",
+
+"TE AMO AMANHÃ ❤️",
+
+"TE AMO PRA SEMPRE ❤️",
+
+"TE AMO EM TODAS AS VERSÕES ❤️",
+
+"TE AMO EM QUALQUER UNIVERSO ❤️",
+
+"TE AMO EM QUALQUER DIMENSÃO ❤️",
+
+"TE AMO ATÉ A LUA E VOLTA ❤️",
+
+"TE AMO MAIS QUE CHOCOLATE ❤️",
+
+"TE AMO MAIS QUE WI-FI ❤️",
+
+"TE AMO MAIS QUE DORMIR ❤️",
+
+"TE AMO MAIS DO QUE DEVERIA ❤️",
+
+"TE AMO. PRONTO. ❤️",
+
+"TE AMO. ACABOU. ❤️",
+
+"TE AMO. FIM DA DISCUSSÃO. ❤️"
+
+];
+
+
+/* ========================================= */
+/* DESENHOS GRANDES */
+/* ========================================= */
+
+const desenhosGrandes = [
+
+`
+      ❤️
+   ❤️ TE ❤️
+  ❤️  AMO  ❤️
+   ❤️ TE ❤️
+      ❤️
+`,
+
+`
+    ✨
+  ✨✨✨
+ ✨ TE ✨
+✨ AMO ✨
+ ✨ TE ✨
+  ✨✨✨
+    ✨
+`,
+
+`
+♡♡♡♡♡♡♡♡♡♡
+♡            ♡
+♡   TE AMO   ♡
+♡            ♡
+♡♡♡♡♡♡♡♡♡♡
+`,
+
+`
+████████████
+█          █
+█  TE AMO  █
+█          █
+████████████
+`,
+
+`
+╔══════════════╗
+║              ║
+║    TE AMO    ║
+║              ║
+╚══════════════╝
+`,
+
+`
+       💗
+     💗💗💗
+   💗 TE AMO 💗
+     💗💗💗
+       💗
+`
+
+];
+
+
+/* ========================================= */
+/* GERADOR */
+/* ========================================= */
+
+function gerarTexto(i) {
+
+    const tipo =
+        i % 10;
+
+    if (tipo === 0) {
+
+        return desenhos[
+            i % desenhos.length
+        ];
+
+    }
+
+    if (tipo === 1) {
+
+        return molduras[
+            i % molduras.length
+        ];
+
+    }
+
+    if (tipo === 2) {
+
+        return desenhosGrandes[
+            i % desenhosGrandes.length
+        ];
+
+    }
+
+    if (tipo === 3) {
+
+        return "❤️ ".repeat(
+            (i % 5) + 1
+        )
+        + "<br>TE AMO<br>"
+        + "❤️ ".repeat(
+            (i % 5) + 1
+        );
+
+    }
+
+    if (tipo === 4) {
+
+        return "✨ ".repeat(
+            (i % 4) + 1
+        )
+        + "<br>TE AMO<br>"
+        + "✨ ".repeat(
+            (i % 4) + 1
+        );
+
+    }
+
+    if (tipo === 5) {
+
+        return "♡ ".repeat(
+            (i % 7) + 2
+        )
+        + "<br>TE AMO<br>"
+        + "♡ ".repeat(
+            (i % 7) + 2
+        );
+
+    }
+
+    if (tipo === 6) {
+
+        return "💗 ".repeat(
+            (i % 6) + 1
+        )
+        + "<br>EU TE AMO<br>"
+        + "💗 ".repeat(
+            (i % 6) + 1
+        );
+
+    }
+
+    if (tipo === 7) {
+
+        return frases[
+            i % frases.length
+        ];
+
+    }
+
+    if (tipo === 8) {
+
+        return `
+        ★<br>
+        TE AMO<br>
+        ★
+        `;
+
+    }
+
+    return `
+
+        💖<br>
+        T E &nbsp; A M O<br>
+        💖
+
+    `;
+
+}
+
+
+/* ========================================= */
+/* GERAR 5.000 */
+/* ========================================= */
+
+function gerar() {
+
+    container.innerHTML = "";
+
+    for (
+        let i = 0;
+        i < 5000;
+        i++
+    ) {
+
+        const card =
+            document.createElement("div");
+
+        card.className =
+            "card estilo" +
+            ((i % 10) + 1);
+
+        card.innerHTML =
+            gerarTexto(i);
+
+        card.style.animationDelay =
+            ((i % 20) * 0.02) + "s";
+
+        container.appendChild(card);
+
+    }
+
+    contador.innerText =
+        "5.000 formas diferentes de dizer TE AMO ❤️";
+
+}
+
+
+/* ========================================= */
+/* EMBARALHAR */
+/* ========================================= */
+
+function embaralhar() {
+
+    const cards =
+        Array.from(
+            document.querySelectorAll(".card")
+        );
+
+    for (
+        let i = cards.length - 1;
+        i > 0;
+        i--
+    ) {
+
+        const j =
+            Math.floor(
+                Math.random() * (i + 1)
+            );
+
+        container.appendChild(
+            cards[j]
+        );
+
+        cards.splice(j, 1);
+
+    }
+
+}
+
+
+/* ========================================= */
+/* INICIAR */
+/* ========================================= */
+
+gerar();
+
+
+</script>
+
+
+</body>
+
+</html>
